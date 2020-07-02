@@ -1,6 +1,6 @@
 #### `InterfaceManager.extendIntefaces`
 
-Generates ** interface rules ** and assembly ** class members **. When inheriting interfaces, ** performs interface comparison **.
+Generates **interface rules** and assembly **class members**. When inheriting interfaces, **performs interface comparison**.
 
 Uses magic arguments (dynamically add arguments and depending on the type of argument its role will depend)
 ```js
@@ -12,7 +12,7 @@ let Interfaces=[
 // way 1 
 InterfaceManager.extendIntefaces (
 	MyClass, // the class for which interface rules are generated. An interface may also be specified.
-	false,  // - false (default) - interface comparison, true - interface сonsolidation
+	false,  // - false (default) - interface comparison, true -  Interface Merging
 	false, //  true - own properties will be created  according to descriptors  installed in the prototype chain.  false(dafult)
 	...Interfaces // rest - Interfaces. 
 );
@@ -20,7 +20,7 @@ InterfaceManager.extendIntefaces (
 // way 2 
 InterfaceManager.extendIntefaces (
 	MyClass, // the class for which interface rules are generated. An interface may also be specified.
-	false,   // - false (default) - interface comparison, true - interface сonsolidation
+	false,   // - false (default) - interface comparison, true -  Interface Merging
 	...Interfaces // rest - Interfaces. 
 )
 
@@ -38,7 +38,8 @@ Generates interface rules, assembly of class members and subsequent class valida
 
 #### `InterfaceManager.expandIntefaces`
 
-Generates interface rules and assembly of class members. When inheriting, implements the union of interfaces.
+
+Generates interface rules and assembly of class members. When inheriting, implements  **interfaces merging**.
 ```js
 //way 1
 	let Interfaces=[
