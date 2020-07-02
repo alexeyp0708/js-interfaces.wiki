@@ -2,7 +2,7 @@ If you are implementing an OOP-style API for JS and you need teamwork, then you 
 
 Exemple
 ```js
-export {InterfaceManager} from '.your_project/lib/Interfaces/src/export.js';
+import {InterfaceManager} from '.your_project/lib/Interfaces/src/export.js';
 class MyTypeClass{};
 
 //declare interface
