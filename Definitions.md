@@ -24,3 +24,6 @@ You need to understand the definitions so that the documentation is clear to you
 
 **Assembling class members** - creating a sandbox for class members. 
 
+**Interface Comparison** - the **criteria** of the child interface are compared with the criteria of the parent interface and if the verification is successful, then for the class member, the criteria of the child interface are applied.
+
+**Interface Consolidation** -clones the criteria of the parent interface and combine with the criteria of the child interface.
