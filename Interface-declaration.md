@@ -1,5 +1,5 @@
-An example of direct inheritance.
 
+An example of direct inheritance.
 ```js
 class MyInterface {
 	method(){}
@@ -57,7 +57,7 @@ InterfaceManager.implementInterfaces(MyClass);
 ### Direct inheritance
 
 Inheriting Interfaces through the semantics of the JS (ES6) language.
-
+With _ direct inheritance_, the assembly will be done through ** interface comparison **.
 ```js
 class MyInterface{
 }
@@ -95,7 +95,6 @@ class MyInterface2{
 MyInterface2.isInterface=true;
 
 class MyClass {
-
 }
 /*
 Inheritance occurs by listing the Interfaces in InterfaceManager.extendIntefaces/InterfaceManager.implementInterfaces for the class MyClass
