@@ -1,5 +1,3 @@
-
-
 - [Introduction](https://github.com/ALexeyP0708/Js-Interfaces/wiki/Introduction)  
 - [Definitions](https://github.com/ALexeyP0708/Js-Interfaces/wiki/Definitions)  
 - [Basic rules](https://github.com/ALexeyP0708/Js-Interfaces/wiki/Basic-rules)  
