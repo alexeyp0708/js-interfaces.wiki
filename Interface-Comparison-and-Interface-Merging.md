@@ -74,5 +74,3 @@ InterfaceManager.extendIntefaces(
 	...arguments
 	)
 ```
-
-When merging, the criteria will be merged 
